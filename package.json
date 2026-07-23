@@ -1,0 +1,14 @@
+{
+  "name": "zero-telegram-bot",
+  "version": "1.0.0",
+  "description": "Zero Labs Telegram Bot — code health, crypto signals, Pro activation",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {
+    "grammy": "^1.21.0",
+    "zero-code-analyzer": "file:../zero-code-analyzer"
+  }
+}
